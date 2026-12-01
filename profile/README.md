@@ -1,48 +1,28 @@
-<div align="center">
+<a href="https://stomalabs.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Foothills-Nurseries/.github/main/profile/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Foothills-Nurseries/.github/main/profile/banner-light.svg">
+    <img alt="Stoma Labs: small openings, everything flows through" src="https://raw.githubusercontent.com/Foothills-Nurseries/.github/main/profile/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-### Small openings. Everything flows through.
+<p align="center">
+  <a href="https://stomalabs.com"><img alt="Website: stomalabs.com" src="https://img.shields.io/badge/website-stomalabs.com-4f7a46"></a>
+  <img alt="Based in Alberta" src="https://img.shields.io/badge/based%20in-Alberta-4f7a46">
+  <img alt="Status: in pilot" src="https://img.shields.io/badge/status-in%20pilot-4f7a46">
+</p>
 
-[stomalabs.com](https://stomalabs.com) · [What we're building](https://stomalabs.com/#products) · [How we build](https://stomalabs.com/#approach) · [Who we are](https://stomalabs.com/#origin)
+Practical tools for nurseries, contractors and the fleets that serve them. Everything we make gets used in a working operation before we offer it to anyone else.
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Growers and supply yards</strong><br>Tools that connect what's growing, what's sold and what leaves the yard, so the office and the field see the same thing.</td>
+    <td width="50%" valign="top"><strong>Contractors</strong><br>Tools that keep each job's documents, purchases and approvals in one place from start to finish.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>Fleets</strong><br>Tools that put every unit, driver and inspection on one schedule and flag what's coming due.</td>
+    <td width="50%" valign="top"><strong>Field crews</strong><br>Tools that work offline, with large buttons, photos and signatures, and keep records ready for an audit.</td>
+  </tr>
+</table>
 
----
-
-> **stoma** /ˈstoʊ.mə/ · *n.* pl. *stomata*
-> A pore in a leaf's surface, flanked by two guard cells that open and close it. Every stoma is tiny, yet together they move almost all the water and air a plant exchanges.
-
-That is our design brief: small, focused tools that keep the whole operation breathing.
-
-## What we're building
-
-We build for the people who keep Alberta's yards, job sites and trucks running.
-
-| For | What we're working on |
-| --- | --- |
-| **Growers and supply yards**<br><sub>Nurseries, greenhouses, bulk yards</sub> | Tools that connect what's growing, what's sold and what leaves the yard, so the office and the field see the same thing. |
-| **Contractors**<br><sub>Mechanical and general contractors</sub> | Tools that keep each job's documents, purchases and approvals in one place from start to finish. |
-| **Fleets**<br><sub>Trucks, trailers and drivers</sub> | Tools that put every unit, driver and inspection on one schedule and flag what's coming due. |
-| **Field crews**<br><sub>Safety and daily paperwork</sub> | Tools that work offline, with large buttons, photos and signatures, and keep records ready for an audit. |
-
-## How we build
-
-**Field-first. Works with gloves on.** Large buttons, offline drafts, photos and signatures. Forms get finished at the truck instead of re-typed in the office that night.
-
-**Audit-ready. Every change has a name on it.** Who did what, when, and what it was before. Ready when an auditor or inspector asks.
-
-**Canadian. Made for Alberta.** Designed with Alberta operators and the way they actually work, with Canadian hosting planned.
-
-## Who we are
-
-We spent years bending off-the-shelf software to fit a nursery and a pipe shop. Then we started building our own.
-
-Stoma Labs grew out of two family-run Alberta businesses: a tree nursery and a process mechanical contractor. Everything we make gets used in our own operations before we offer it to anyone else. We're small, and we're building carefully.
-
-## Links
-
-- 🌱 **Website:** [stomalabs.com](https://stomalabs.com)
-- 🧰 **Products:** [stomalabs.com/#products](https://stomalabs.com/#products)
-- 📐 **Our approach:** [stomalabs.com/#approach](https://stomalabs.com/#approach)
-- 📍 **Rocky View County, Alberta**
-
-<sub>© 2026 Stoma Labs. Our repositories are private while our tools are in pilot.</sub>
+<p align="center"><a href="https://stomalabs.com">Visit stomalabs.com →</a></p>
