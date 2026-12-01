@@ -1,10 +1,6 @@
 <div align="center">
 
-# Stoma Labs
-
-**Small openings. Everything flows through.**
-
-Practical software for growers, contractors and fleets. Built in working Alberta operations.
+### Small openings. Everything flows through.
 
 [stomalabs.com](https://stomalabs.com) · [What we're building](https://stomalabs.com/#products) · [How we build](https://stomalabs.com/#approach) · [Who we are](https://stomalabs.com/#origin)
 
